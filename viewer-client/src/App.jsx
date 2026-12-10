@@ -308,13 +308,6 @@ function apiFetch(endpoint, options = {}) {
   return fetch(`${API_URL}${endpoint}`, options);
 }
 
-function resolveAssetUrl(url = '') {
-  if (!url) return '';
-  if (/^https?:\/\//i.test(url)) return url;
-  const path = url.startsWith('/') ? url : `/${url}`;
-  return `${UPLOADS_URL}${path}`;
-}
-
 function getTestIdFromUrl() {
   const params = new URLSearchParams(window.location.search);
   return params.get('testId') || '';
@@ -560,7 +553,7 @@ export default function App() {
             {q.imageUrl && (
               <div className="q-img-box">
                 <img
-                  src={resolveAssetUrl(q.imageUrl)}
+                  src={`${UPLOADS_URL}${q.imageUrl}`}
                   alt={q.imageAlt || `Question ${q.number}`}
                 />
               </div>
