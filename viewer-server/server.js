@@ -4,8 +4,64 @@ import mongoose from 'mongoose';
 import cors from 'cors';
 
 const app = express();
-app.use(cors());
+
+const allowedOrigins = process.env.ALLOWED_ORIGINS
+  ? process.env.ALLOWED_ORIGINS.split(',').map((origin) => origin.trim()).filter(Boolean)
+  : null;
+
+app.use(
+  cors(
+    allowedOrigins
+      ? {
+          origin(origin, callback) {
+            if (!origin || allowedOrigins.includes(origin)) {
+              return callback(null, true);
+            }
+            return callback(new Error('Not allowed by CORS'));
+          },
+          credentials: true
+        }
+      : undefined
+  )
+);
+
 app.use(express.json());
+
+let cachedConnection = null;
+
+async function connectDB() {
+  if (mongoose.connection.readyState === 1) {
+    return mongoose.connection;
+  }
+
+  if (!process.env.MONGO_URI) {
+    throw new Error('MONGO_URI environment variable is not set');
+  }
+
+  if (!cachedConnection) {
+    cachedConnection = mongoose.connect(process.env.MONGO_URI, {
+      bufferCommands: false
+    });
+  }
+
+  try {
+    await cachedConnection;
+    return mongoose.connection;
+  } catch (err) {
+    cachedConnection = null;
+    throw err;
+  }
+}
+
+app.use('/api', async (req, res, next) => {
+  try {
+    await connectDB();
+    next();
+  } catch (err) {
+    console.error('MongoDB connection error:', err.message);
+    res.status(500).json({ error: 'Database connection failed' });
+  }
+});
 
 function detectSubject(partName = '') {
   const lower = partName.toLowerCase();
@@ -261,15 +317,19 @@ app.get('/api/report', async (req, res) => {
   }
 });
 
-const PORT = process.env.PORT || 5050;
-
-try {
-  await mongoose.connect(process.env.MONGO_URI);
-  console.log('Answer Viewer connected to MongoDB');
-  app.listen(PORT, () => {
-    console.log(`Curious Answer Viewer API running on http://localhost:${PORT}`);
-  });
-} catch (err) {
-  console.error('MongoDB connection failed:', err.message);
-  process.exit(1);
+if (!process.env.VERCEL) {
+  const PORT = process.env.PORT || 5050;
+  connectDB()
+    .then(() => {
+      console.log('Answer Viewer connected to MongoDB');
+      app.listen(PORT, () => {
+        console.log(`Curious Answer Viewer API running on http://localhost:${PORT}`);
+      });
+    })
+    .catch((err) => {
+      console.error('MongoDB connection failed:', err.message);
+      process.exit(1);
+    });
 }
+
+export default app;
