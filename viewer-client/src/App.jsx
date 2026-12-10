@@ -303,7 +303,8 @@ import './App.css';
 import MathText from './components/MathText.jsx';
 
 const API_URL = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
-const UPLOADS_URL = (import.meta.env.UPLOADS || '').replace(/\/+$/, '');
+const UPLOADS_URL = (import.meta.env.VITE_UPLOADS || '').replace(/\/+$/, '');
+
 function apiFetch(endpoint, options = {}) {
   return fetch(`${API_URL}${endpoint}`, options);
 }
@@ -348,6 +349,8 @@ export default function App() {
   const loadReport = useCallback(async (testId = selectedTestId) => {
     setLoading(true);
     setError('');
+    console.log(UPLOADS_URL);
+
     try {
       const query = testId ? `?testId=${encodeURIComponent(testId)}` : '';
       const res = await apiFetch(`/api/report${query}`);
