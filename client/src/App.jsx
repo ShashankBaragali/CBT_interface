@@ -31,8 +31,8 @@
 //     async function fetchInitialData() {
 //       try {
 //         const [probsRes, cfgRes] = await Promise.all([
-//           fetch('/api/problems'),
-//           fetch('/api/test-config')
+//           apiFetch('/api/problems'),
+//           apiFetch('/api/test-config')
           
 //         ]);
 //         const data = await probsRes.json();
@@ -127,7 +127,7 @@
 //       prev.map((p) => (p._id === problemId ? { ...p, ...patch } : p))
 //     );
 //     try {
-//       const res = await fetch(`/api/problems/${problemId}`, {
+//       const res = await apiFetch(`/api/problems/${problemId}`, {
 //         method: 'PATCH',
 //         headers: { 'Content-Type': 'application/json' },
 //         body: JSON.stringify(patch)
@@ -254,7 +254,7 @@
 //   }
 
 //   async function handleResetAndReturnToStart() {
-//     const res = await fetch('/api/problems/reset', { method: 'POST' });
+//     const res = await apiFetch('/api/problems/reset', { method: 'POST' });
 //     const fresh = await res.json();
 //     setProblems(fresh);
 //     setCurrentIndex(0);
@@ -701,6 +701,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import './App.css';
 import MathText from './components/MathText.jsx';
+const API_URL = import.meta.env.VITE_API_URL || '';
 
 const INITIAL_SECONDS = 30 * 60;
 
@@ -783,7 +784,9 @@ export default function App() {
     instructions: [],
     parts: []
   });
-
+const apiFetch = (endpoint, options = {}) => {
+    return apiFetch(`${API_URL}${endpoint}`, options);
+};
   const isExamActive =
     Boolean(selectedTestId) && testStarted && !submitted && !loading && problems.length > 0;
 
@@ -791,7 +794,7 @@ export default function App() {
     setTestsLoading(true);
     setTestsError('');
     try {
-      const res = await fetch('/api/tests');
+      const res = await apiFetch('/api/tests');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       setTestsList(Array.isArray(data) ? data : []);
@@ -826,7 +829,7 @@ export default function App() {
       setCurrentIndex(0);
 
       try {
-        const res = await fetch(`/api/tests/${encodeURIComponent(selectedTestId)}`);
+        const res = await apiFetch(`/api/tests/${encodeURIComponent(selectedTestId)}`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const payload = await res.json();
         if (cancelled) return;
@@ -908,7 +911,7 @@ export default function App() {
     setTestConfig((prev) => ({ ...prev, submitted: true }));
 
     try {
-      await fetch(`/api/tests/${encodeURIComponent(selectedTestId)}`, {
+      await apiFetch(`/api/tests/${encodeURIComponent(selectedTestId)}`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ submitted: true })
@@ -1033,7 +1036,7 @@ export default function App() {
       prev.map((p) => (p._id === problemId ? { ...p, ...patch } : p))
     );
     try {
-      const res = await fetch(`/api/problems/${problemId}`, {
+      const res = await apiFetch(`/api/problems/${problemId}`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...patch, testId: selectedTestId })
