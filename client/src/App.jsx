@@ -818,7 +818,7 @@ const apiFetch = (endpoint, options = {}) => {
             {currentProblem.imageUrl && (
               <div className="problem-image-wrap">
                 <img
-                  src={currentProblem.imageUrl}
+                  src={`${API_URL}${currentProblem.imageUrl}`}
                   alt={currentProblem.imageAlt || `Question ${currentProblem.number}`}
                   className="problem-image"
                 />
