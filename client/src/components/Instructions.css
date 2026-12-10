@@ -1,0 +1,35 @@
+.cbt-instructions .instructions-list {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+  color: #334155;
+  line-height: 1.5;
+  margin: 4px 0 10px;
+}
+
+.cbt-instructions .instructions-list > li > strong {
+  color: #0f172a;
+}
+
+.cbt-instructions .instructions-sublist {
+  list-style-type: disc;
+  padding-left: 18px;
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #475569;
+  font-size: 13px;
+}
+
+.cbt-instructions li.instructions-note {
+  list-style: none;
+  margin-left: -20px;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-left: 3px solid #4338ca;
+  border-radius: 0 6px 6px 0;
+  color: #1e293b;
+}

@@ -1,0 +1,74 @@
+[{
+  "_id": "curious-exam",
+  "durationSeconds": 7200,
+  "parts": [
+    {
+      "id": "phy-sec-a-msq",
+      "name": "Physics — Section A: One or More Correct (Q1–Q6)",
+      "questionCount": 6,
+      "marking": {
+        "mode": "msq",
+        "full": 4,
+        "wrong": -2,
+        "partialPerOption": 1
+      }
+    },
+    {
+      "id": "phy-sec-a-match",
+      "name": "Physics — Section B: Matching List (Q7–Q10)",
+      "questionCount": 4,
+      "marking": {
+        "mode": "single",
+        "full": 3,
+        "wrong": -1,
+        "partialPerOption": 0
+      }
+    },
+    {
+      "id": "phy-sec-b-num",
+      "name": "Physics — Section C: Numerical Value (Q11–Q18)",
+      "questionCount": 8,
+      "marking": {
+        "mode": "numerical",
+        "full": 3,
+        "wrong": 0,
+        "partialPerOption": 0
+      }
+    },
+    {
+      "id": "math-sec-a-msq",
+      "name": "Mathematics — Section A: One or More Correct (Q19–Q24)",
+      "questionCount": 6,
+      "marking": {
+        "mode": "msq",
+        "full": 4,
+        "wrong": -2,
+        "partialPerOption": 1
+      }
+    },
+    {
+      "id": "math-sec-a-match",
+      "name": "Mathematics — Section B: Matching List (Q25–Q28)",
+      "questionCount": 4,
+      "marking": {
+        "mode": "single",
+        "full": 3,
+        "wrong": -1,
+        "partialPerOption": 0
+      }
+    },
+    {
+      "id": "math-sec-b-num",
+      "name": "Mathematics — Section C: Numerical Value (Q29–Q36)",
+      "questionCount": 8,
+      "marking": {
+        "mode": "numerical",
+        "full": 3,
+        "wrong": 0,
+        "partialPerOption": 0
+      }
+    }
+  ],
+  "title": "JEE Advanced Mock 01",
+  "totalMarks": 120
+}]

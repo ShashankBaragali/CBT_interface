@@ -1,0 +1,1650 @@
+[{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86bc"
+  },
+  "number": 1,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "Four dancers start their dance by forming a square with side $l = 9\\text{ m}$. After that, they always move anticlockwise towards their neighbour with variable velocity $v = k\\sqrt{x}$ where $k = 0.1\\text{ m}^{1/2}\\text{s}^{-1}$ and $x$ is the distance of the closest neighbour in meter. Then choose the correct option(s).",
+  "imageUrl": "/uploads/q1.png",
+  "images": [],
+  "imageAlt": "Four dancers at corners of a square moving anticlockwise",
+  "options": [
+    {
+      "key": "A",
+      "text": "All the dancers will meet with each other at $t = 60\\text{ sec}$ after they start their dance.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86bd"
+      }
+    },
+    {
+      "key": "B",
+      "text": "Angular velocity of the line joining the adjacent dancers increases with time.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86be"
+      }
+    },
+    {
+      "key": "C",
+      "text": "All the dancers will meet with each other at $t = 63\\text{ sec}$ after they start their dance.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86bf"
+      }
+    },
+    {
+      "key": "D",
+      "text": "Magnitude of acceleration of each dancer remains constant with time.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86c0"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "A",
+    "B",
+    "D"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "A",
+    "D",
+    "B"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.271Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:40:38.580Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86c1"
+  },
+  "number": 2,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "A point object of mass $m = 2\\text{ kg}$ is connected to a cylinder of radius $R = 1\\text{ m}$ via a massless inextensible rope. At time $t = 0$ the object is moving with an initial velocity $v_0 = 5\\text{ m/s}$ perpendicular to the rope as shown in the figure. The rope has initial length $L_0 = 10\\text{ m}$ and having non zero tension. Figure shows the top view and the motion of the object is taking place on the horizontal smooth surface and the cylinder is always fixed. The point object moves such that the rope wraps up around the cylinder. The rope will break when the tension in the rope exceeds $100\\text{ N}$. Then choose the correct option(s).",
+  "imageUrl": "/uploads/q2.png",
+  "images": [],
+  "imageAlt": "Point object attached by rope wrapping around fixed cylinder",
+  "options": [
+    {
+      "key": "A",
+      "text": "Kinetic energy of the object at the instant when the rope breaks is $25\\text{ J}$.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86c2"
+      }
+    },
+    {
+      "key": "B",
+      "text": "Angular momentum of the object about the axis of the cylinder at the instant when the rope breaks is less than $5\\text{ kg-m}^2/\\text{sec}$.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86c3"
+      }
+    },
+    {
+      "key": "C",
+      "text": "Angular momentum of the object about the axis of the cylinder at the instant when the rope breaks is equal to $5\\text{ kg-m}^2/\\text{sec}$.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86c4"
+      }
+    },
+    {
+      "key": "D",
+      "text": "Angular momentum of the object about the axis of the cylinder at the instant when the rope breaks is greater than $5\\text{ kg-m}^2/\\text{sec}$.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86c5"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "A",
+    "C"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "A",
+    "C"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.275Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:35:41.045Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86c6"
+  },
+  "number": 3,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "Two discs are mounted on thin, lightweight rods oriented through their centres and normal to the discs. These axles are constrained to be vertical at all times, and the discs can pivot frictionlessly on the rods. The discs have identical thickness and are made up of the same material, but having different radii $r_1$ and $r_2$. The discs are given angular velocities $\\omega_1$ and $\\omega_2$, respectively, and $L_1$ and $L_2$ represent angular momentum of the discs along their rotational axis respectively. Now they are brought into contact at the edges. After the discs interact via friction it is found that both discs come exactly to a halt. Which of the following(s) must hold? Ignore effects associated with the vertical rods.",
+  "imageUrl": "/uploads/q3.png",
+  "images": [],
+  "imageAlt": "Two rotating discs brought into edge contact",
+  "options": [
+    {
+      "key": "A",
+      "text": "$\\omega_1 r_1^4 = \\omega_2 r_2^4$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86c7"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$\\omega_1 r_1^3 = \\omega_2 r_2^3$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86c8"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$\\frac{L_1}{L_2} = \\frac{r_1}{r_2}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86c9"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$\\frac{L_1}{L_2} = \\frac{\\omega_1 r_1^2}{\\omega_2 r_2^2}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86ca"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "B",
+    "C"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "B"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.276Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:46:32.424Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86cb"
+  },
+  "number": 4,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "A dumbbell is formed by connecting two identical particles each of mass $m$ with a massless rod. The system is placed on a horizontal smooth surface and impulse $J$ is applied in two ways as shown in the figure as situation-(i) (impulse $J$ at the centre perpendicular to the rod) and situation-(ii) (impulse $J$ at particle $A$ perpendicular to the rod). Then just after the application of impulse, choose the correct option(s).",
+  "imageUrl": "/uploads/q4.png",
+  "images": [],
+  "imageAlt": "Dumbbell subjected to impulse J at centre vs at end A",
+  "options": [
+    {
+      "key": "A",
+      "text": "Velocity of centre of mass with respect to ground frame in situation-(i) and situation-(ii) are same.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86cc"
+      }
+    },
+    {
+      "key": "B",
+      "text": "Kinetic energy of the dumbbell with respect to centre of mass frame in situation-(i) and situation-(ii) are same.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86cd"
+      }
+    },
+    {
+      "key": "C",
+      "text": "Angular momentum of the dumbbell with respect to centre of mass frame in situation-(i) and situation-(ii) are different.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86ce"
+      }
+    },
+    {
+      "key": "D",
+      "text": "Velocity of particle A in situation-(ii) is double of velocity of particle A in situation-(i) just after the application of impulse.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86cf"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "A",
+    "C",
+    "D"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "A",
+    "C"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.276Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:51:11.577Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86d0"
+  },
+  "number": 5,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "Three particles A, B and C are simultaneously thrown from a cliff and their trajectories are shown in the given figure. Neglect air resistance and take gravity to be uniform during the motion. If $u_A^y$, $u_B^y$ and $u_C^y$ denote the initial vertical components of velocity of particles A, B and C respectively and the times $t_A$, $t_B$ and $t_C$ they take to hit the ground respectively, then",
+  "imageUrl": "/uploads/q5.png",
+  "images": [],
+  "imageAlt": "Three projectile trajectories A, B, and C thrown from a cliff",
+  "options": [
+    {
+      "key": "A",
+      "text": "$u_B^y > u_C^y > u_A^y$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86d1"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$u_B^y > u_A^y > u_C^y$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86d2"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$t_A < t_C < t_B$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86d3"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$t_C < t_A < t_B$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86d4"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "B",
+    "D"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "B",
+    "D"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.277Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:02:12.383Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86d5"
+  },
+  "number": 6,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "A thin rod has an unknown non-uniform density. It is mounted on an axle passing perpendicular to it, through its centre of mass as shown and is then rotated about the axle. The axle divides the rod into two parts, one on each side of it. Which of the following must be true, no matter how the mass in the rod is distributed?",
+  "imageUrl": "/uploads/q6.png",
+  "images": [],
+  "imageAlt": "Non-uniform thin rod rotating about axle through centre of mass",
+  "options": [
+    {
+      "key": "A",
+      "text": "The two parts must have the same mass.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86d6"
+      }
+    },
+    {
+      "key": "B",
+      "text": "The magnitudes of the linear momentum of the two parts must be equal.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86d7"
+      }
+    },
+    {
+      "key": "C",
+      "text": "The magnitudes of the angular momentum of the two parts about the centre of mass must be equal.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86d8"
+      }
+    },
+    {
+      "key": "D",
+      "text": "The kinetic energies of two parts must be equal.",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86d9"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "B"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "B"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.279Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:04:40.700Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86da"
+  },
+  "number": 7,
+  "type": "mcq",
+  "allowMultiple": false,
+  "prompt": "List-I describes systems and List-II gives possible values of work done in Joules. Which one of the following options is correct?",
+  "imageUrl": "/uploads/q7.png",
+  "images": [],
+  "imageAlt": "Matching List Q7",
+  "options": [
+    {
+      "key": "A",
+      "text": "$\\text{I} \\to \\text{R},\\ \\text{II} \\to \\text{T},\\ \\text{III} \\to \\text{P},\\ \\text{IV} \\to \\text{P}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86db"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$\\text{I} \\to \\text{S},\\ \\text{II} \\to \\text{T},\\ \\text{III} \\to \\text{Q},\\ \\text{IV} \\to \\text{P}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86dc"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$\\text{I} \\to \\text{R},\\ \\text{II} \\to \\text{Q},\\ \\text{III} \\to \\text{P},\\ \\text{IV} \\to \\text{P}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86dd"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$\\text{I} \\to \\text{T},\\ \\text{II} \\to \\text{Q},\\ \\text{III} \\to \\text{Q},\\ \\text{IV} \\to \\text{P}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86de"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "C"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "A"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.279Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T07:23:46.708Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86df"
+  },
+  "number": 8,
+  "type": "mcq",
+  "allowMultiple": false,
+  "prompt": ".",
+  "imageUrl": "/uploads/q8.png",
+  "images": [],
+  "imageAlt": "Matching List Q8",
+  "options": [
+    {
+      "key": "A",
+      "text": "$\\text{I} \\to \\text{P},\\ \\text{II} \\to \\text{Q},\\ \\text{III} \\to \\text{T},\\ \\text{IV} \\to \\text{S}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86e0"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$\\text{I} \\to \\text{Q},\\ \\text{II} \\to \\text{R},\\ \\text{III} \\to \\text{S},\\ \\text{IV} \\to \\text{T}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86e1"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$\\text{I} \\to \\text{Q},\\ \\text{II} \\to \\text{S},\\ \\text{III} \\to \\text{T},\\ \\text{IV} \\to \\text{R}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86e2"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$\\text{I} \\to \\text{R},\\ \\text{II} \\to \\text{Q},\\ \\text{III} \\to \\text{S},\\ \\text{IV} \\to \\text{T}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86e3"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "B"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.280Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T07:23:46.725Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86e4"
+  },
+  "number": 9,
+  "type": "mcq",
+  "allowMultiple": false,
+  "prompt": ".",
+  "imageUrl": "/uploads/q9.png",
+  "images": [],
+  "imageAlt": "Matching List Q9",
+  "options": [
+    {
+      "key": "A",
+      "text": "$\\text{I} \\to \\text{T},\\ \\text{II} \\to \\text{R},\\ \\text{III} \\to \\text{S},\\ \\text{IV} \\to \\text{Q}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86e5"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$\\text{I} \\to \\text{T},\\ \\text{II} \\to \\text{R},\\ \\text{III} \\to \\text{S},\\ \\text{IV} \\to \\text{P}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86e6"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$\\text{I} \\to \\text{T},\\ \\text{II} \\to \\text{S},\\ \\text{III} \\to \\text{R},\\ \\text{IV} \\to \\text{Q}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86e7"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$\\text{I} \\to \\text{T},\\ \\text{II} \\to \\text{Q},\\ \\text{III} \\to \\text{R},\\ \\text{IV} \\to \\text{P}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86e8"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "A"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.280Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T07:30:07.590Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86e9"
+  },
+  "number": 10,
+  "type": "mcq",
+  "allowMultiple": false,
+  "prompt": ".",
+  "imageUrl": "/uploads/q10.png",
+  "images": [],
+  "imageAlt": "Matching List Q10",
+  "options": [
+    {
+      "key": "A",
+      "text": "$\\text{I} \\to \\text{P},\\ \\text{II} \\to \\text{Q},\\ \\text{III} \\to \\text{R},\\ \\text{IV} \\to \\text{T}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86ea"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$\\text{I} \\to \\text{S},\\ \\text{II} \\to \\text{Q},\\ \\text{III} \\to \\text{P},\\ \\text{IV} \\to \\text{R}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86eb"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$\\text{I} \\to \\text{P},\\ \\text{II} \\to \\text{R},\\ \\text{III} \\to \\text{S},\\ \\text{IV} \\to \\text{Q}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86ec"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$\\text{I} \\to \\text{S},\\ \\text{II} \\to \\text{P},\\ \\text{III} \\to \\text{Q},\\ \\text{IV} \\to \\text{T}$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86ed"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "C"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.280Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T07:30:52.516Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86ee"
+  },
+  "number": 11,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "Two massless rods are attached to frictionless pivots, with their ends touching. The distances between the pivot points and the endpoints of the rods are shown in the figure (left rod: $2\\text{ m}$ from $F$ to pivot and $1\\text{ m}$ from pivot to contact; right rod: $0.5\\text{ m}$ from contact to pivot and $2\\text{ m}$ from pivot to $F_1$). Neglect friction force between the rods; if a force $F = 9\\text{ N}$ is applied at the left end of the left rod, what force $F_1$ (in newton) must be applied at the right end of the right rod to keep the system in equilibrium?",
+  "imageUrl": "/uploads/q11.png",
+  "images": [],
+  "imageAlt": "Two pivoted massless rods with ends touching under forces F and F1",
+  "options": [],
+  "correctAnswer": [
+    "4.5"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.280Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:04:42.412Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86ef"
+  },
+  "number": 12,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "A small sphere slides with a speed $v = 60\\text{ m/s}$ on a frictionless horizontal surface between two parallel massive walls, one of which is fixed and the other can be moved. Initial distance between walls is $L$. The sphere bounces between the walls perfectly elastically. Now the right wall is moved towards the left wall by a distance $0.01L$ with speed $0.0001v$. Then what is the final speed of the sphere after the said movement of the wall in $\\text{m/s}$?",
+  "imageUrl": "/uploads/q12.png",
+  "images": [],
+  "imageAlt": "Sphere bouncing between fixed wall and slowly moving wall",
+  "options": [],
+  "correctAnswer": [
+    "60.6"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.281Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:04:45.608Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86f0"
+  },
+  "number": 13,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "Figure shows a laptop made of two identical uniform plates, each of mass $m = 1\\text{ kg}$ connected by a hinge and placed on a rough horizontal surface as shown. The hinge is locked when the screen makes an angle of $120^\\circ$ from the keypad of the laptop. Assume that the laptop does not slide on the horizontal surface; then what is the minimum force (in newton) that can be applied on the top of the laptop, in the plane of the page to cause the bottom of the laptop to lift off the ground? (Take $g = 10\\text{ m/s}^2$)",
+  "imageUrl": "/uploads/q13.png",
+  "images": [],
+  "imageAlt": "Laptop with screen opened at 120 degrees on rough horizontal surface",
+  "options": [],
+  "correctAnswer": [
+    "2.5"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "2.5"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.281Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:10:44.107Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86f1"
+  },
+  "number": 14,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "A block of mass $m = 1\\text{ kg}$ is dropped vertically onto a fixed ramp from a height of $h = 2.5\\text{ m}$ with angle $\\theta = 37^\\circ$ with horizontal and having coefficient of static friction and kinetic friction $\\mu = 0.5$. The block is dropped in such a way that it does not rotate after colliding with the ramp. Throughout this problem assume that the time of the collision is negligible. The block slides down the ramp immediately after impact. What is the speed (in $\\text{m/s}$) of the block right after the collision? (Take $g = 10\\text{ m/s}^2$)",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [],
+  "correctAnswer": [
+    "1.41"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.281Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:12:07.336Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86f2"
+  },
+  "number": 15,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "One end of a non-stretchable rope is tied to a fixed knob $O$, while the other end $B$ of the rope is moving horizontally with a constant velocity $u_B = 1\\text{ m/s}$. That rope goes through a small ring $A$, which can move freely along a horizontal straight rod as shown in the figure. Determine velocity $u_A$ of the ring (in $\\text{m/s}$), when the inclined section of the rope makes an angle $\\alpha = 30^\\circ$ with the rod.",
+  "imageUrl": "/uploads/q15.png",
+  "images": [],
+  "imageAlt": "Rope fixed at O passing through sliding ring A to moving end B",
+  "options": [],
+  "correctAnswer": [
+    "7.46"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "0.6"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.281Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:19:26.392Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86f3"
+  },
+  "number": 16,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "Two small bodies with masses $m$ and $2m$ are attached to a spring of negligible mass. Initially the compressed spring forms a straight vertical line, when both objects are launched with same velocities $v_0 = 1\\text{ m/s}$ in the horizontal direction as shown in the figure. Initial height of the lower body is $h = 1\\text{ m}$ from the ground, while distance of heavier body is $2h = 2\\text{ m}$. After $t = 0.1\\text{ sec}$ from the launch, lower body hits the ground. Determine height $H$ (in $\\text{m}$) of the upper body from the ground at that moment of time. (assume no air drag and $g = 10\\text{ m/s}^2$)",
+  "imageUrl": "/uploads/q16.png",
+  "images": [],
+  "imageAlt": "Two masses m and 2m connected by vertical spring launched horizontally",
+  "options": [],
+  "correctAnswer": [
+    "2.43"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "1"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.281Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:56:34.199Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86f4"
+  },
+  "number": 17,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "A right triangular wooden block of mass $M = 4\\text{ kg}$ (with base angles $37^\\circ$ and $53^\\circ$) is at rest on a smooth table as shown in the figure. Two smaller wooden cubes both of mass $m = 2\\text{ kg}$, initially at rest on the two sides of the larger block start sliding down. What is the normal force (in newton) applied by the system on the table? (take $g = 9.8\\text{ m/s}^2$)",
+  "imageUrl": "/uploads/q17.png",
+  "images": [],
+  "imageAlt": "Two cubes sliding down 37 and 53 degree faces of wedge on smooth table",
+  "options": [],
+  "correctAnswer": [
+    "58.8"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.281Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:19:41.160Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86f5"
+  },
+  "number": 18,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "The 'wall of death' ride consists of a drum with diameter $d = 10\\text{ m}$ which rotates at an angular velocity $\\omega$ as shown in figure-(a). Passengers stand against the inside vertical rough wall and as the ride speeds up to angular velocity $\\omega$, they are held against the wall and cannot slide down due to friction with the wall. The rotating drum is now tilted so that its axis of rotation is $\\theta = 37^\\circ$ above the horizontal as shown in figure-(b). If the coefficient of friction between the wall and the passenger is $\\mu = 0.5$, then find the minimum angular velocity $\\omega_0$ (in $\\text{rad/s}$) of the drum so that passengers are held against the wall at the highest point. (Take $g = 10\\text{ m/s}^2$)",
+  "imageUrl": "/uploads/q18.png",
+  "images": [],
+  "imageAlt": "Vertical and tilted wall of death cylindrical drum",
+  "options": [],
+  "correctAnswer": [
+    "2"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.281Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:19:41.171Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86f6"
+  },
+  "number": 19,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "To the parabola $x^2 = 4ay$, tangent is drawn at any point $(x_1, y_1)$ other than the vertex. If tangents are drawn to the circle $x^2 + y^2 = 4a^2$ from any point on this tangent such that all the corresponding chords of contact pass through a fixed point $(x_2, y_2)$ then",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [
+    {
+      "key": "A",
+      "text": "$y_1, 2a, y_2$ are in Geometric Progression",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86f7"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$-4, \\frac{x_1}{x_2}, \\frac{y_1}{y_2}$ are in Geometric Progression",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86f8"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$\\frac{x_1}{2}, 2a, x_2$ are in Geometric Progression",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86f9"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$x_1 x_2 + y_1 y_2 = 4a^2$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86fa"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "C",
+    "D"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "D",
+    "C"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.281Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:56:10.153Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec86fb"
+  },
+  "number": 20,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "If maximum value of $f(x) = \\frac{3\\sqrt{2x^2 + x}}{2x^2 + x + 2\\sin^2\\theta}$ (where $x > 0$) is $\\frac{3}{\\sqrt{2}}$, then $\\theta$ may lie in",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [
+    {
+      "key": "A",
+      "text": "$\\left(-\\frac{\\pi}{6}, \\frac{\\pi}{6}\\right)$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86fc"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$\\left(-\\frac{\\pi}{4}, \\frac{\\pi}{4}\\right)$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86fd"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$\\left(-\\frac{\\pi}{3}, \\frac{\\pi}{3}\\right)$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86fe"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$(-\\pi, \\pi)$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec86ff"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "B",
+    "C",
+    "D"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "B",
+    "C",
+    "D"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.282Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:56:17.818Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec8700"
+  },
+  "number": 21,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "Normal to the circle $x^2 + y^2 = 9$ divides the circle having centre at $(3\\sqrt{2}, \\frac{3}{2})$ and radius $3$ in the areas of ratio $(2\\pi - 3\\sqrt{3}) : (10\\pi + 3\\sqrt{3})$. Then the normal can be",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [
+    {
+      "key": "A",
+      "text": "$\\sqrt{2}y = x$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8701"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$y = \\sqrt{2}x$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8702"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$5y + \\sqrt{2}x = 0$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8703"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$\\sqrt{2}y + x = 0$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8704"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "B",
+    "C"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.282Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:53:22.840Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec8705"
+  },
+  "number": 22,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "If $\\alpha = p\\cos^3\\theta \\cdot \\sin^2\\theta$, $\\beta = p\\sin^3\\theta \\cdot \\cos^2\\theta$ and $\\frac{(\\alpha^2 + \\beta^2)^a}{(\\alpha\\beta)^b}$ ($a, b \\in \\mathbb{N}$) is independent of $\\theta$, then $(a, b)$ is equal to",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [
+    {
+      "key": "A",
+      "text": "$(4, 5)$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8706"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$(8, 10)$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8707"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$(5, 4)$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8708"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$(10, 8)$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8709"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "C",
+    "D"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "C",
+    "D"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.282Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:01:11.166Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec870a"
+  },
+  "number": 23,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "If one of the lines represented by $4x^2 + pxy + 6y^2 = 0$ is perpendicular to one of the lines given by $4x^2 + qxy - 6y^2 = 0$ and the other lines represented by them are coincident, then the value of $p - 2q$ is",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [
+    {
+      "key": "A",
+      "text": "$-6$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec870b"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$-8$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec870c"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$8$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec870d"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$6$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec870e"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "A",
+    "D"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "A",
+    "D"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.282Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:08:45.892Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec870f"
+  },
+  "number": 24,
+  "type": "mcq",
+  "allowMultiple": true,
+  "prompt": "The expression $\\frac{x^3}{2}\\operatorname{cosec}^2\\left(\\tan^{-1}\\left(\\frac{x}{y}\\right)\\right) + \\frac{y^3}{2}\\sec^2\\left(\\tan^{-1}\\left(\\frac{y}{x}\\right)\\right)$ is divisible by",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [
+    {
+      "key": "A",
+      "text": "$x + y$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8710"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$x^2 + y^2$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8711"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$x^3 + y^3$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8712"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$x^2 - y^2$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8713"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "A",
+    "B"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.282Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:08:55.176Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec8714"
+  },
+  "number": 25,
+  "type": "mcq",
+  "allowMultiple": false,
+  "prompt": "Match List-I with List-II for solutions/integral values across (I)–(IV). The correct option is:",
+  "imageUrl": "/uploads/mq1.png",
+  "images": [],
+  "imageAlt": "Matching List Q25",
+  "options": [
+    {
+      "key": "A",
+      "text": "$(\\text{I}) \\to (\\text{T});\\ (\\text{II}) \\to (\\text{P});\\ (\\text{III}) \\to (\\text{S});\\ (\\text{IV}) \\to (\\text{Q})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8715"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$(\\text{I}) \\to (\\text{S});\\ (\\text{II}) \\to (\\text{P});\\ (\\text{III}) \\to (\\text{R});\\ (\\text{IV}) \\to (\\text{Q})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8716"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$(\\text{I}) \\to (\\text{Q});\\ (\\text{II}) \\to (\\text{P});\\ (\\text{III}) \\to (\\text{T});\\ (\\text{IV}) \\to (\\text{S})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8717"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$(\\text{I}) \\to (\\text{R});\\ (\\text{II}) \\to (\\text{T});\\ (\\text{III}) \\to (\\text{P});\\ (\\text{IV}) \\to (\\text{S})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8718"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "C"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.282Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:19:46.887Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec8719"
+  },
+  "number": 26,
+  "type": "mcq",
+  "allowMultiple": false,
+  "prompt": "Let $t_1 = (\\sin^{-1} x)^{\\sin^{-1} x}$, $t_2 = (\\sin^{-1} x)^{\\cos^{-1} x}$, $t_3 = (\\cos^{-1} x)^{\\sin^{-1} x}$, $t_4 = (\\cos^{-1} x)^{\\cos^{-1} x}$; match List-I with List-II. The correct option is:",
+  "imageUrl": "/uploads/mq2.png",
+  "images": [],
+  "imageAlt": "Matching List Q26",
+  "options": [
+    {
+      "key": "A",
+      "text": "$(\\text{I}) \\to (\\text{T});\\ (\\text{II}) \\to (\\text{S});\\ (\\text{III}) \\to (\\text{Q});\\ (\\text{IV}) \\to (\\text{R})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec871a"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$(\\text{I}) \\to (\\text{Q});\\ (\\text{II}) \\to (\\text{T});\\ (\\text{III}) \\to (\\text{S});\\ (\\text{IV}) \\to (\\text{P})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec871b"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$(\\text{I}) \\to (\\text{R});\\ (\\text{II}) \\to (\\text{Q});\\ (\\text{III}) \\to (\\text{S});\\ (\\text{IV}) \\to (\\text{T})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec871c"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$(\\text{I}) \\to (\\text{P});\\ (\\text{II}) \\to (\\text{Q});\\ (\\text{III}) \\to (\\text{R});\\ (\\text{IV}) \\to (\\text{S})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec871d"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "B"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.283Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:21:42.381Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec871e"
+  },
+  "number": 27,
+  "type": "mcq",
+  "allowMultiple": false,
+  "prompt": "Match List-I with List-II across conic, calculus, probability, and polynomial statements (I)–(IV). The correct option is:",
+  "imageUrl": "/uploads/mq3.png",
+  "images": [],
+  "imageAlt": "Matching List Q27",
+  "options": [
+    {
+      "key": "A",
+      "text": "$(\\text{I}) \\to (\\text{S});\\ (\\text{II}) \\to (\\text{T});\\ (\\text{III}) \\to (\\text{Q});\\ (\\text{IV}) \\to (\\text{R})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec871f"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$(\\text{I}) \\to (\\text{P});\\ (\\text{II}) \\to (\\text{Q});\\ (\\text{III}) \\to (\\text{S});\\ (\\text{IV}) \\to (\\text{T})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8720"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$(\\text{I}) \\to (\\text{Q});\\ (\\text{II}) \\to (\\text{S});\\ (\\text{III}) \\to (\\text{R});\\ (\\text{IV}) \\to (\\text{T})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8721"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$(\\text{I}) \\to (\\text{R});\\ (\\text{II}) \\to (\\text{T});\\ (\\text{III}) \\to (\\text{P});\\ (\\text{IV}) \\to (\\text{Q})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8722"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "D"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "D"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.283Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:27:39.465Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec8723"
+  },
+  "number": 28,
+  "type": "mcq",
+  "allowMultiple": false,
+  "prompt": "Match List-I with List-II across coordinate geometry and mensuration statements (I)–(IV). The correct option is:",
+  "imageUrl": "/uploads/mq4.png",
+  "images": [],
+  "imageAlt": "Matching List Q28",
+  "options": [
+    {
+      "key": "A",
+      "text": "$(\\text{I}) \\to (\\text{P});\\ (\\text{II}) \\to (\\text{R});\\ (\\text{III}) \\to (\\text{S});\\ (\\text{IV}) \\to (\\text{Q})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8724"
+      }
+    },
+    {
+      "key": "B",
+      "text": "$(\\text{I}) \\to (\\text{Q});\\ (\\text{II}) \\to (\\text{S});\\ (\\text{III}) \\to (\\text{P});\\ (\\text{IV}) \\to (\\text{R})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8725"
+      }
+    },
+    {
+      "key": "C",
+      "text": "$(\\text{I}) \\to (\\text{T});\\ (\\text{II}) \\to (\\text{P});\\ (\\text{III}) \\to (\\text{S});\\ (\\text{IV}) \\to (\\text{R})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8726"
+      }
+    },
+    {
+      "key": "D",
+      "text": "$(\\text{I}) \\to (\\text{S});\\ (\\text{II}) \\to (\\text{P});\\ (\\text{III}) \\to (\\text{T});\\ (\\text{IV}) \\to (\\text{Q})$",
+      "_id": {
+        "$oid": "6b1509ed472b4ce4efec8727"
+      }
+    }
+  ],
+  "correctAnswer": [
+    "B"
+  ],
+  "tolerance": 0,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "B"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.283Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T08:33:36.558Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec8728"
+  },
+  "number": 29,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "If $\\sin^{-1}\\alpha + \\sin^{-1}\\beta + \\sin^{-1}\\gamma = \\pi$, then $\\frac{\\alpha\\sqrt{1 - \\alpha^2} + \\beta\\sqrt{1 - \\beta^2} + \\gamma\\sqrt{1 - \\gamma^2}}{\\alpha\\beta\\gamma}$ is equal to",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [],
+  "correctAnswer": [
+    "2"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "2"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.283Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:12:01.909Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec8729"
+  },
+  "number": 30,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "If $b^2 + c^2 = 2023a^2$, where $a, b, c$ are the side lengths of $\\triangle ABC$ for usual notation, then $\\frac{\\cot A}{\\cot B + \\cot C}$ is equal to",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [],
+  "correctAnswer": [
+    "1011"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.283Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:13:11.717Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec872a"
+  },
+  "number": 31,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "For the hyperbola $\\frac{x^2}{25} - \\frac{y^2}{45} = 1$, the chord $x\\cos\\theta + y\\sin\\theta = \\lambda$ subtends a right angle at the centre. Then the length of tangent to the circle, concentric with this hyperbola, to which the given chord is a tangent, from the point $P(5, 5\\sqrt{2})$ is",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [],
+  "correctAnswer": [
+    "4.33"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.283Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:13:16.309Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec872b"
+  },
+  "number": 32,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "Two circles $S$ and $S'$ pass through both the points $P(1, -2)$ and $Q(2, 3)$ such that the line $x - 3y + 9 = 0$ is a common tangent touching them at $A$ and $B$ respectively. If the possible coordinates of a point $R$ are $(\\alpha, \\beta)$ such that $PARB$ is a parallelogram and $\\alpha = \\frac{a}{b}$, $\\beta = \\frac{c}{d}$ (both in lowest forms) with $a, b, c, d \\in \\mathbb{I}$, then $|abcd|$ is",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [],
+  "correctAnswer": [
+    "34937"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.284Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:13:27.205Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec872c"
+  },
+  "number": 33,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "For real numbers $x$ and $y$ satisfying $x^2 + 4y^2 - 6x + 4y + 9 = 0$. Then the absolute difference between the maximum and minimum values of $(8x - 12y)$ is",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [],
+  "correctAnswer": [
+    "20"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "28"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.284Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:17:24.628Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec872d"
+  },
+  "number": 34,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "There are two families of lines in a plane $y = x + i$ and $y = -x + i$, where $i \\in \\{0, 1, 2, 3, 4, 5\\}$. The number of squares having diagonal lengths of odd units, formed by these lines is",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [],
+  "correctAnswer": [
+    "35"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": true,
+  "solution": [
+    "35"
+  ],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.284Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:37:41.725Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec872e"
+  },
+  "number": 35,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "Points $P, Q, R$ lie on the parabola $y^2 = 4ax$. Tangents to the parabola at these points taken in pairs, intersect at $A, B, C$. The ratio of the areas of $\\triangle ABC$ and $\\triangle PQR$ is",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [],
+  "correctAnswer": [
+    "0.5"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.284Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:37:41.742Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b1509ed472b4ce4efec872f"
+  },
+  "number": 36,
+  "type": "numerical",
+  "allowMultiple": false,
+  "prompt": "The sum of all possible values of $\\alpha$ (in degrees) such that $\\cos^3 3\\alpha + \\cos^3 5\\alpha = 8\\cos^3 4\\alpha \\cos^3 \\alpha$ where $\\alpha$ is measured in degrees and $\\alpha \\in (100^\\circ, 200^\\circ)$, is",
+  "imageUrl": "",
+  "images": [],
+  "imageAlt": "",
+  "options": [],
+  "correctAnswer": [
+    "906"
+  ],
+  "tolerance": 0.01,
+  "visited": true,
+  "answered": false,
+  "solution": [],
+  "marked": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-06T07:08:29.284Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-06T09:35:45.567Z"
+  }
+}]
