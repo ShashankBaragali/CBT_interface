@@ -4,45 +4,21 @@ import Problem from './models/Problem.js';
 import TestConfig from './models/TestConfig.js';
 
 export const testConfig = {
-  _id: 'conic-sections-practice-01',
-  title: 'Mathematics: Conic Sections (Ellipse & Parabola)',
+  _id: 'conic-section-practice-02',
+  title: 'Mathematic: Conic Section (Complete)',
   durationSeconds: 60 * 60,
-  totalMarks: 63,
+  totalMarks: 60,
   submitted: false,
   instructions: [
-    'All questions are from JEE Advanced Conic Sections (Ellipse & Mixed Conics).',
-    'Section 1 (Q1–Q5): Single Choice Questions (+3 for correct, -1 for wrong).',
-    'Section 2 (Q6–Q8): Numerical Value Questions (+4 for correct, 0 for wrong).',
-    'Section 3 (Q9–Q12): Multiple Correct Questions (+4 for all correct, +1 partial per correct option if no wrong option is selected, -2 for wrong).',
-    'Section 4 (Q13): Matrix Match Single Choice (+3 for correct, -1 for wrong).',
-    'Section 5 (Q14–Q18): Comprehension / Passage-Based Single Choice (+3 for correct, -1 for wrong).'
+    'This test contains 17 Mathematics questions selected from FIITJEE AITS 2023–24 Part Test II (Paper 1 & Paper 2).',
+    'Section 1 (Q1–Q4): One or More than One Correct (+4 full marks, +1 partial per correct option if no wrong option is selected, -2 for wrong).',
+    'Section 2 (Q5–Q12): Single Choice Questions (+3 for correct, -1 for wrong). Q12 is converted from a numerical question.',
+    'Section 3 (Q13–Q17): Numerical Value Questions (+4 for correct, 0 for wrong or unanswered).'
   ],
   parts: [
     {
-      id: 'sec-1-scq',
-      name: 'Section 1: Single Choice',
-      questionCount: 5,
-      marking: {
-        mode: 'single',
-        full: 3,
-        wrong: -1,
-        partialPerOption: 0
-      }
-    },
-    {
-      id: 'sec-2-num',
-      name: 'Section 2: Numerical Value',
-      questionCount: 3,
-      marking: {
-        mode: 'numerical',
-        full: 4,
-        wrong: 0,
-        partialPerOption: 0
-      }
-    },
-    {
-      id: 'sec-3-msq',
-      name: 'Section 3: Multiple Correct',
+      id: 'sec-1-msq',
+      name: 'Section 1: Multiple Correct',
       questionCount: 4,
       marking: {
         mode: 'msq',
@@ -52,9 +28,9 @@ export const testConfig = {
       }
     },
     {
-      id: 'sec-4-match',
-      name: 'Section 4: Match the Following',
-      questionCount: 1,
+      id: 'sec-2-scq',
+      name: 'Section 2: Single Correct',
+      questionCount: 8,
       marking: {
         mode: 'single',
         full: 3,
@@ -63,13 +39,13 @@ export const testConfig = {
       }
     },
     {
-      id: 'sec-5-passage',
-      name: 'Section 5: Comprehension Passages',
+      id: 'sec-3-num',
+      name: 'Section 3: Numerical Value',
       questionCount: 5,
       marking: {
-        mode: 'single',
-        full: 3,
-        wrong: -1,
+        mode: 'numerical',
+        full: 4,
+        wrong: 0,
         partialPerOption: 0
       }
     }
@@ -77,24 +53,24 @@ export const testConfig = {
 };
 
 export const sampleQuestions = [
-  // ==================== SECTION 1: SINGLE CHOICE (Q1 - Q5) ====================
+  // ==================== SECTION 1: MULTIPLE CORRECT (Q1 - Q4) ====================
   {
-    testId: 'conic-sections-practice-01',
-    number: 1, // Book Q137
+    testId: 'conic-section-practice-02',
+    number: 1, // Paper 1 - Q36
     type: 'mcq',
-    allowMultiple: false,
+    allowMultiple: true,
     prompt:
-      'Let $S$ denote the locus of the point of intersection of the pair of lines $4x - 3y = 12\\alpha$ and $4\\alpha x + 3\\alpha y = 12$, where $\\alpha$ varies over the set of non-zero real numbers. Let $T$ be the tangent to $S$ passing through the points $(p, 0)$ and $(0, q)$, $q > 0$, and parallel to the line $4x - \\frac{3}{\\sqrt{2}}y = 0$. Then the value of $pq$ is',
+      'Let $B, C, D$ represent the feet of normals from point $A$ to the curve $P : y^2 - 4x = 0$. Let $S = \\{(B, C, D) : A \\text{ lies on } x^2 + y^2 - 40x + 399 = 0\\}$. Let $R = \\{(x, y) : (x, y) \\text{ is centroid of } \\triangle FGH;\\ (F, G, H) \\in S\\}$. Then which of the following is/are TRUE?',
     imageUrl: '',
     images: [],
     imageAlt: '',
     options: [
-      { key: 'A', text: '$-6\\sqrt{2}$' },
-      { key: 'B', text: '$-3\\sqrt{2}$' },
-      { key: 'C', text: '$-9\\sqrt{2}$' },
-      { key: 'D', text: '$-12\\sqrt{2}$' }
+      { key: 'A', text: '$(11, 0) \\in R$' },
+      { key: 'B', text: '$(12, 0) \\in R$' },
+      { key: 'C', text: '$n(R \\cap S) = 0$' },
+      { key: 'D', text: '$n(R \\cap S) = 2$' }
     ],
-    correctAnswer: ['A'],
+    correctAnswer: ['B', 'C'],
     tolerance: 0,
     visited: false,
     answered: false,
@@ -102,22 +78,22 @@ export const sampleQuestions = [
     marked: []
   },
   {
-    testId: 'conic-sections-practice-01',
-    number: 2, // Book Q138
+    testId: 'conic-section-practice-02',
+    number: 2, // Paper 1 - Q37
     type: 'mcq',
-    allowMultiple: false,
+    allowMultiple: true,
     prompt:
-      'Consider the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$. Let $S(p, q)$ be a point in the first quadrant such that $\\frac{p^2}{9} + \\frac{q^2}{4} > 1$. Two tangents are drawn from $S$ to the ellipse, of which one meets the ellipse at one end point of the minor axis and the other meets the ellipse at a point $T$ in the fourth quadrant. Let $R$ be the vertex of the ellipse with positive $x$-coordinate and $O$ be the center of the ellipse. If the area of the triangle $\\triangle ORT$ is $\\frac{3}{2}$, then which of the following options is correct?',
+      'Let $S : x^2 + y^2 = 4$ and $L : x + y = 1$. Let the points where $L$ intersects $S$ be $B$ and $C$. $A$ is any variable point on the circle $S$. Let the locus of reflection of the orthocentre of triangle $ABC$ in $BC$ be $S\'$. Then which of the following is/are TRUE?',
     imageUrl: '',
     images: [],
     imageAlt: '',
     options: [
-      { key: 'A', text: '$q = 2, p = 3\\sqrt{3}$' },
-      { key: 'B', text: '$q = 2, p = 4\\sqrt{3}$' },
-      { key: 'C', text: '$q = 1, p = 5\\sqrt{3}$' },
-      { key: 'D', text: '$q = 1, p = 6\\sqrt{3}$' }
+      { key: 'A', text: '$\\angle BAC$ can be equal to $\\tan^{-1}(\\sqrt{7})$' },
+      { key: 'B', text: '$\\angle BAC$ can be equal to $\\cot^{-1}\\left(-\\frac{1}{\\sqrt{7}}\\right)$' },
+      { key: 'C', text: 'Area bounded by $S\'$ is more than $12$ sq. units' },
+      { key: 'D', text: 'Number of points of intersection of $S\'$ and $L$ is $2$' }
     ],
-    correctAnswer: ['A'],
+    correctAnswer: ['A', 'B', 'C'],
     tolerance: 0,
     visited: false,
     answered: false,
@@ -125,20 +101,68 @@ export const sampleQuestions = [
     marked: []
   },
   {
-    testId: 'conic-sections-practice-01',
-    number: 3, // Book Q140
+    testId: 'conic-section-practice-02',
+    number: 3, // Paper 2 - Q39
     type: 'mcq',
-    allowMultiple: false,
+    allowMultiple: true,
     prompt:
-      'The normal at a point $P$ on the ellipse $x^2 + 4y^2 = 16$ meets the $x$-axis at $Q$. If $M$ is the mid-point of the line segment $PQ$, then the locus of $M$ intersects the latus rectums of the given ellipse at the points',
+      'The normal at $P_1(4, 2)$ on the curve $xy = 8$ meets the curve again at $P_2$, then the normal at $P_2$ meets the curve again at $P_3$ and so on. Then',
     imageUrl: '',
     images: [],
     imageAlt: '',
     options: [
-      { key: 'A', text: '$\\left(\\pm \\frac{3\\sqrt{5}}{2}, \\pm \\frac{2}{7}\\right)$' },
-      { key: 'B', text: '$\\left(\\pm \\frac{3\\sqrt{5}}{2}, \\pm \\sqrt{\\frac{19}{4}}\\right)$' },
-      { key: 'C', text: '$\\left(\\pm 2\\sqrt{3}, \\pm \\frac{1}{7}\\right)$' },
-      { key: 'D', text: '$\\left(\\pm 2\\sqrt{3}, \\pm \\frac{4\\sqrt{3}}{7}\\right)$' }
+      { key: 'A', text: 'slope of normal at $P_{100}$ is $2^{3^{99}}$' },
+      { key: 'B', text: 'slope of normal at $P_{100}$ is $\\frac{1}{2^{3^{99}}}$' },
+      { key: 'C', text: 'if chord joining $P_1$ and $P_4$ subtends right angle at point $Q$ on the curve, then slope of normal at $Q$ is $2^{13}$' },
+      { key: 'D', text: 'slope of tangent at $P_9$ is $\\frac{1}{2^{3^8}}$' }
+    ],
+    correctAnswer: ['B', 'C'],
+    tolerance: 0,
+    visited: false,
+    answered: false,
+    solution: [],
+    marked: []
+  },
+  {
+    testId: 'conic-section-practice-02',
+    number: 4, // Paper 2 - Q40
+    type: 'mcq',
+    allowMultiple: true,
+    prompt:
+      'A hyperbola having eccentricity $\\frac{5}{4}$ passes through the point $P(5, 6)$. If the nearer focus is $(2, 2)$ and the equation of the tangent at $P$ on the hyperbola is $3x + 4y - 39 = 0$, then',
+    imageUrl: '',
+    images: [],
+    imageAlt: '',
+    options: [
+      { key: 'A', text: 'length of latus rectum of hyperbola is $22.5$' },
+      { key: 'B', text: 'length of chord through $(2, 2)$ parallel to the tangent at $P$ is $22.5$' },
+      { key: 'C', text: 'length of perpendicular from the focus other than $(2, 2)$ on the tangent at $P$ is $45$' },
+      { key: 'D', text: 'area of the triangle enclosed by the tangent at $P$ and asymptotes of the hyperbola is $300$' }
+    ],
+    correctAnswer: ['A', 'B', 'C', 'D'],
+    tolerance: 0,
+    visited: false,
+    answered: false,
+    solution: [],
+    marked: []
+  },
+
+  // ==================== SECTION 2: SINGLE CORRECT (Q5 - Q12) ====================
+  {
+    testId: 'conic-section-practice-02',
+    number: 5, // Paper 1 - Q38
+    type: 'mcq',
+    allowMultiple: false,
+    prompt:
+      'Let $H$ be a hyperbola having eccentricity $e$ and $C$ be the smallest circle touching $H$ and its pair of asymptotes. The ratio of the radius of $C$ to the length of the semi-conjugate axis of $H$ equals',
+    imageUrl: '',
+    images: [],
+    imageAlt: '',
+    options: [
+      { key: 'A', text: '$e$' },
+      { key: 'B', text: '$e + \\sqrt{e^2 - 1}$' },
+      { key: 'C', text: '$e - \\sqrt{e^2 - 1}$' },
+      { key: 'D', text: '$\\frac{1}{e}$' }
     ],
     correctAnswer: ['C'],
     tolerance: 0,
@@ -148,20 +172,20 @@ export const sampleQuestions = [
     marked: []
   },
   {
-    testId: 'conic-sections-practice-01',
-    number: 4, // Book Q141
+    testId: 'conic-section-practice-02',
+    number: 6, // Paper 1 - Q39
     type: 'mcq',
     allowMultiple: false,
     prompt:
-      'The line passing through the extremity $A$ of the major axis and extremity $B$ of the minor axis of the ellipse $x^2 + 9y^2 = 9$ meets its auxiliary circle at the point $M$. Then the area of the triangle with vertices at $A$, $M$ and the origin $O$ is',
+      'Let the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ and the hyperbola $\\frac{x^2}{A^2} - \\frac{y^2}{B^2} = 1$ be such that their respective end points of latus rectum coincide. Then the sum of squares of their eccentricities equals',
     imageUrl: '',
     images: [],
     imageAlt: '',
     options: [
-      { key: 'A', text: '$\\frac{31}{10}$' },
-      { key: 'B', text: '$\\frac{29}{10}$' },
-      { key: 'C', text: '$\\frac{21}{10}$' },
-      { key: 'D', text: '$\\frac{27}{10}$' }
+      { key: 'A', text: '$\\frac{7}{4}$' },
+      { key: 'B', text: '$2$' },
+      { key: 'C', text: '$\\frac{11}{4}$' },
+      { key: 'D', text: 'None of these' }
     ],
     correctAnswer: ['D'],
     tolerance: 0,
@@ -171,243 +195,20 @@ export const sampleQuestions = [
     marked: []
   },
   {
-    testId: 'conic-sections-practice-01',
-    number: 5, // Book Q142
+    testId: 'conic-section-practice-02',
+    number: 7, // Paper 1 - Q40
     type: 'mcq',
     allowMultiple: false,
     prompt:
-      'The minimum area of triangle formed by the tangent to the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ and coordinate axes is',
+      'If the lines $2x + y + c = 0$ and $x + 2y + c = 0$; $c = 1, 2, 3$ intersect the hyperbola $H$ at exactly one point each, then the eccentricity of $H$ can be equal to',
     imageUrl: '',
     images: [],
     imageAlt: '',
     options: [
-      { key: 'A', text: '$ab\\text{ sq. units}$' },
-      { key: 'B', text: '$\\frac{a^2 + b^2}{2}\\text{ sq. units}$' },
-      { key: 'C', text: '$\\frac{(a + b)^2}{2}\\text{ sq. units}$' },
-      { key: 'D', text: '$\\frac{a^2 + ab + b^2}{3}\\text{ sq. units}$' }
-    ],
-    correctAnswer: ['A'],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-
-  // ==================== SECTION 2: NUMERICAL VALUE (Q6 - Q8) ====================
-  {
-    testId: 'conic-sections-practice-01',
-    number: 6, // Book Q147
-    type: 'numerical',
-    allowMultiple: false,
-    prompt:
-      'Suppose that the foci of the ellipse $\\frac{x^2}{9} + \\frac{y^2}{5} = 1$ are $(f_1, 0)$ and $(f_2, 0)$ where $f_1 > 0$ and $f_2 < 0$. Let $P_1$ and $P_2$ be two parabolas with a common vertex at $(0, 0)$ and with foci at $(f_1, 0)$ and $(2f_2, 0)$, respectively. Let $T_1$ be a tangent to $P_1$ which passes through $(2f_2, 0)$ and $T_2$ be a tangent to $P_2$ which passes through $(f_1, 0)$. If $m_1$ is the slope of $T_1$ and $m_2$ is the slope of $T_2$, then the value of $\\left(\\frac{1}{m_1^2} + m_2^2\\right)$ is',
-    imageUrl: '',
-    images: [],
-    imageAlt: '',
-    options: [],
-    correctAnswer: [4],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-  {
-    testId: 'conic-sections-practice-01',
-    number: 7, // Book Q149
-    type: 'numerical',
-    allowMultiple: false,
-    prompt:
-      'Consider the ellipse $E$ given by $\\frac{x^2}{18} + \\frac{y^2}{12} = 1$. Let $H$ be a hyperbola whose eccentricity is the reciprocal of the eccentricity of $E$ and whose foci are the same as that of $E$. Let $P$ and $Q$ be the points of intersection of $H$ and the parabola $\\sqrt{5}y = x^2$ in the first quadrant. Let $d$ be the distance between $P$ and $Q$. If $a$ and $b$ are the integers such that $d^2 = a + b\\sqrt{5}$, then the value of $a - b$ is',
-    imageUrl: '',
-    images: [],
-    imageAlt: '',
-    options: [],
-    correctAnswer: [24],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-  {
-    testId: 'conic-sections-practice-01',
-    number: 8, // Book Q150
-    type: 'numerical',
-    allowMultiple: false,
-    prompt:
-      'Let $E$ be the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$. For any three distinct points $P$, $Q$ and $Q\'$ on $E$, let $M(P, Q)$ be the mid-point of the line segment joining $P$ and $Q$, and $M(P, Q\')$ be the mid-point of the line segment joining $P$ and $Q\'$. Then the maximum possible value of the distance between $M(P, Q)$ and $M(P, Q\')$, as $P$, $Q$ and $Q\'$ vary on $E$, is',
-    imageUrl: '',
-    images: [],
-    imageAlt: '',
-    options: [],
-    correctAnswer: [4],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-
-  // ==================== SECTION 3: MULTIPLE CORRECT (Q9 - Q12) ====================
-  {
-    testId: 'conic-sections-practice-01',
-    number: 9, // Book Q151
-    type: 'mcq',
-    allowMultiple: true,
-    prompt:
-      'Let $P(x_1, y_1)$ and $Q(x_2, y_2)$ be two distinct points on the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ such that $y_1 > 0$ and $y_2 > 0$. Let $C$ denote the circle $x^2 + y^2 = 9$, and $M$ be the point $(3, 0)$. Suppose the line $x = x_1$ intersects $C$ at $R$, and the line $x = x_2$ intersects $C$ at $S$, such that the $y$-coordinates of $R$ and $S$ are positive. Let $\\angle ROM = \\frac{\\pi}{6}$ and $\\angle SOM = \\frac{\\pi}{3}$, where $O$ denotes the origin $(0, 0)$. Let $|XY|$ denote the length of the line segment $XY$. Then which of the following statements is (are) TRUE?',
-    imageUrl: '',
-    images: [],
-    imageAlt: '',
-    options: [
-      { key: 'A', text: 'The equation of the line joining $P$ and $Q$ is $2x + 3y = 3(1 + \\sqrt{3})$' },
-      { key: 'B', text: 'The equation of the line joining $P$ and $Q$ is $2x + y = 3(1 + \\sqrt{3})$' },
-      { key: 'C', text: 'If $N_2 = (x_2, 0)$, then $3|N_2Q| = 2|N_2S|$' },
-      { key: 'D', text: 'If $N_1 = (x_1, 0)$, then $9|N_1P| = 4|N_1R|$' }
-    ],
-    correctAnswer: ['A', 'C'],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-  {
-    testId: 'conic-sections-practice-01',
-    number: 10, // Book Q152
-    type: 'mcq',
-    allowMultiple: true,
-    prompt:
-      'Let $T_1$ and $T_2$ be two distinct common tangents to the ellipse $E : \\frac{x^2}{6} + \\frac{y^2}{3} = 1$ and the parabola $P : y^2 = 12x$. Suppose that the tangent $T_1$ touches $P$ and $E$ at the points $A_1$ and $A_2$, respectively and the tangent $T_2$ touches $P$ and $E$ at the points $A_4$ and $A_3$, respectively. Then which of the following statements is (are) true?',
-    imageUrl: '',
-    images: [],
-    imageAlt: '',
-    options: [
-      { key: 'A', text: 'The area of the quadrilateral $A_1A_2A_3A_4$ is $35$ square units' },
-      { key: 'B', text: 'The area of the quadrilateral $A_1A_2A_3A_4$ is $36$ square units' },
-      { key: 'C', text: 'The tangents $T_1$ and $T_2$ meet the $x$-axis at the point $(-3, 0)$' },
-      { key: 'D', text: 'The tangents $T_1$ and $T_2$ meet the $x$-axis at the point $(-6, 0)$' }
-    ],
-    correctAnswer: ['A', 'C'],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-  {
-    testId: 'conic-sections-practice-01',
-    number: 11, // Book Q153 (combined across pages A146 & A147)
-    type: 'mcq',
-    allowMultiple: true,
-    prompt:
-      'Consider two straight lines, each of which is tangent to both the circle $x^2 + y^2 = \\frac{1}{2}$ and the parabola $y^2 = 4x$. Let these lines intersect at the point $Q$. Consider the ellipse whose center is at the origin $O(0, 0)$ and whose semi-major axis is $OQ$. If the length of the minor axis of this ellipse is $\\sqrt{2}$, then which of the following statement(s) is (are) TRUE?',
-    imageUrl: '',
-    images: [],
-    imageAlt: '',
-    options: [
-      { key: 'A', text: 'For the ellipse, the eccentricity is $\\frac{1}{\\sqrt{2}}$ and the length of the latus rectum is $1$' },
-      { key: 'B', text: 'For the ellipse, the eccentricity is $\\frac{1}{2}$ and the length of the latus rectum is $\\frac{1}{2}$' },
-      { key: 'C', text: 'The area of the region bounded by the ellipse between the lines $x = \\frac{1}{\\sqrt{2}}$ and $x = 1$ is $\\frac{1}{4\\sqrt{2}}(\\pi - 2)$' },
-      { key: 'D', text: 'The area of the region bounded by the ellipse between the lines $x = \\frac{1}{\\sqrt{2}}$ and $x = 1$ is $\\frac{1}{16}(\\pi - 2)$' }
-    ],
-    correctAnswer: ['A', 'C'],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-  {
-    testId: 'conic-sections-practice-01',
-    number: 12, // Book Q154
-    type: 'mcq',
-    allowMultiple: true,
-    prompt:
-      'Let $E_1$ and $E_2$ be two ellipses whose centers are at the origin. The major axes of $E_1$ and $E_2$ lie along the $x$-axis and the $y$-axis, respectively. Let $S$ be the circle $x^2 + (y - 1)^2 = 2$. The straight line $x + y = 3$ touches the curves $S$, $E_1$ and $E_2$ at $P$, $Q$ and $R$ respectively. Suppose that $PQ = PR = \\frac{2\\sqrt{2}}{3}$. If $e_1$ and $e_2$ are the eccentricities of $E_1$ and $E_2$, respectively, then the correct expression(s) is (are)',
-    imageUrl: '',
-    images: [],
-    imageAlt: '',
-    options: [
-      { key: 'A', text: '$e_1^2 + e_2^2 = \\frac{43}{40}$' },
-      { key: 'B', text: '$e_1 e_2 = \\frac{\\sqrt{7}}{2\\sqrt{10}}$' },
-      { key: 'C', text: '$|e_1^2 - e_2^2| = \\frac{5}{8}$' },
-      { key: 'D', text: '$e_1 e_2 = \\frac{\\sqrt{3}}{4}$' }
-    ],
-    correctAnswer: ['A', 'B'],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-
-  // ==================== SECTION 4: MATCH THE FOLLOWING (Q13) ====================
-  {
-    testId: 'conic-sections-practice-01',
-    number: 13, // Book Q160
-    type: 'mcq',
-    allowMultiple: false,
-    prompt:
-      'Consider the ellipse $\\frac{x^2}{4} + \\frac{y^2}{3} = 1$. Let $H(\\alpha, 0)$, $0 < \\alpha < 2$, be a point. A straight line drawn through $H$ parallel to the $y$-axis crosses the ellipse and its auxiliary circle at points $E$ and $F$ respectively, in the first quadrant. The tangent to the ellipse at the point $E$ intersects the positive $x$-axis at a point $G$. Suppose the straight line joining $F$ and the origin makes an angle $\\phi$ with the positive $x$-axis.',
-    imageUrl: '/uploads/pr01/q13.png',
-    images: [],
-    imageAlt: '',
-    options: [
-      { key: 'A', text: '(I) $\\to$ (R); (II) $\\to$ (S); (III) $\\to$ (Q); (IV) $\\to$ (P)' },
-      { key: 'B', text: '(I) $\\to$ (R); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P)' },
-      { key: 'C', text: '(I) $\\to$ (Q); (II) $\\to$ (T); (III) $\\to$ (S); (IV) $\\to$ (P)' },
-      { key: 'D', text: '(I) $\\to$ (Q); (II) $\\to$ (S); (III) $\\to$ (Q); (IV) $\\to$ (P)' }
-    ],
-    correctAnswer: ['C'],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-
-  // ==================== SECTION 5: COMPREHENSION PASSAGES (Q14 - Q18) ====================
-  {
-    testId: 'conic-sections-practice-01',
-    number: 14, // Book Q161 (Passage-1)
-    type: 'mcq',
-    allowMultiple: false,
-    prompt:
-      '**Passage-1:** Let $F_1(x_1, 0)$ and $F_2(x_2, 0)$ for $x_1 < 0$ and $x_2 > 0$, be the foci of the ellipse $\\frac{x^2}{9} + \\frac{y^2}{8} = 1$. Suppose a parabola having vertex at the origin and focus at $F_2$ intersects the ellipse at point $M$ in the first quadrant and at point $N$ in the fourth quadrant.\n\nThe orthocentre of the triangle $F_1MN$ is',
-    imageUrl: '',
-    images: [],
-    imageAlt: '',
-    options: [
-      { key: 'A', text: '$\\left(-\\frac{9}{10}, 0\\right)$' },
-      { key: 'B', text: '$\\left(\\frac{2}{3}, 0\\right)$' },
-      { key: 'C', text: '$\\left(\\frac{9}{10}, 0\\right)$' },
-      { key: 'D', text: '$\\left(\\frac{2}{3}, \\sqrt{6}\\right)$' }
-    ],
-    correctAnswer: ['A'],
-    tolerance: 0,
-    visited: false,
-    answered: false,
-    solution: [],
-    marked: []
-  },
-  {
-    testId: 'conic-sections-practice-01',
-    number: 15, // Book Q162 (Passage-1)
-    type: 'mcq',
-    allowMultiple: false,
-    prompt:
-      '**Passage-1:** Let $F_1(x_1, 0)$ and $F_2(x_2, 0)$ for $x_1 < 0$ and $x_2 > 0$, be the foci of the ellipse $\\frac{x^2}{9} + \\frac{y^2}{8} = 1$. Suppose a parabola having vertex at the origin and focus at $F_2$ intersects the ellipse at point $M$ in the first quadrant and at point $N$ in the fourth quadrant.\n\nIf the tangents to the ellipse at $M$ and $N$ meet at $R$ and the normal to the parabola at $M$ meets the $x$-axis at $Q$, then the ratio of area of the triangle $MQR$ to area of the quadrilateral $MF_1NF_2$ is',
-    imageUrl: '',
-    images: [],
-    imageAlt: '',
-    options: [
-      { key: 'A', text: '$3 : 4$' },
-      { key: 'B', text: '$4 : 5$' },
-      { key: 'C', text: '$5 : 8$' },
-      { key: 'D', text: '$2 : 3$' }
+      { key: 'A', text: '$\\frac{5}{4}$' },
+      { key: 'B', text: '$\\sqrt{2}$' },
+      { key: 'C', text: '$\\frac{\\sqrt{10}}{3}$' },
+      { key: 'D', text: 'none of these' }
     ],
     correctAnswer: ['C'],
     tolerance: 0,
@@ -417,20 +218,43 @@ export const sampleQuestions = [
     marked: []
   },
   {
-    testId: 'conic-sections-practice-01',
-    number: 16, // Book Q163 (Passage-2)
+    testId: 'conic-section-practice-02',
+    number: 8, // Paper 1 - Q44 (Matching List)
     type: 'mcq',
     allowMultiple: false,
     prompt:
-      '**Passage-2:** Tangents are drawn from the point $P(3, 4)$ to the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ touching the ellipse at points $A$ and $B$.\n\nThe coordinates of $A$ and $B$ are',
-    imageUrl: '',
+      'Let $L : (l + pm)x + (m + pl)y + n + np = 0$ be a variable line where $l, m, n$ are positive constants and $p$ is a parameter. Match statements/expressions in List-I with corresponding values in List-II.\nThe correct option is:',
+    imageUrl: '/uploads/pr02/q8.png',
     images: [],
     imageAlt: '',
     options: [
-      { key: 'A', text: '$(3, 0)$ and $(0, 2)$' },
-      { key: 'B', text: '$\\left(-\\frac{8}{5}, \\frac{2\\sqrt{161}}{15}\\right)$ and $\\left(-\\frac{9}{5}, \\frac{8}{5}\\right)$' },
-      { key: 'C', text: '$\\left(-\\frac{8}{5}, \\frac{2\\sqrt{161}}{15}\\right)$ and $(0, 2)$' },
-      { key: 'D', text: '$(3, 0)$ and $\\left(-\\frac{9}{5}, \\frac{8}{5}\\right)$' }
+      { key: 'A', text: '(P) $\\to$ (1); (Q) $\\to$ (5); (R) $\\to$ (3); (S) $\\to$ (2)' },
+      { key: 'B', text: '(P) $\\to$ (4); (Q) $\\to$ (1); (R) $\\to$ (1); (S) $\\to$ (2)' },
+      { key: 'C', text: '(P) $\\to$ (2); (Q) $\\to$ (4); (R) $\\to$ (3); (S) $\\to$ (5)' },
+      { key: 'D', text: '(P) $\\to$ (3); (Q) $\\to$ (5); (R) $\\to$ (3); (S) $\\to$ (1)' }
+    ],
+    correctAnswer: ['B'],
+    tolerance: 0,
+    visited: false,
+    answered: false,
+    solution: [],
+    marked: []
+  },
+  {
+    testId: 'conic-section-practice-02',
+    number: 9, // Paper 1 - Q45 (Matching List)
+    type: 'mcq',
+    allowMultiple: false,
+    prompt:
+      'Let $S_1 : x^2 + y^2 - 2x - 2y + 1 = 0$; $S_2 : x^2 + y^2 = 9$; $S_3 : x^2 + y^2 - 6\\sqrt{2}x - 6\\sqrt{2}y + 27 = 0$ and $L$ be the common tangent to $S_2$ and $S_3$. Match the locus of the point in List-I with List-II.\nThe correct option is:',
+    imageUrl: '/uploads/pr02/q9.png',
+    images: [],
+    imageAlt: '',
+    options: [
+      { key: 'A', text: '(P) $\\to$ (5); (Q) $\\to$ (1); (R) $\\to$ (3); (S) $\\to$ (2)' },
+      { key: 'B', text: '(P) $\\to$ (4); (Q) $\\to$ (1); (R) $\\to$ (5); (S) $\\to$ (2)' },
+      { key: 'C', text: '(P) $\\to$ (4); (Q) $\\to$ (1); (R) $\\to$ (3); (S) $\\to$ (5)' },
+      { key: 'D', text: '(P) $\\to$ (4); (Q) $\\to$ (5); (R) $\\to$ (3); (S) $\\to$ (2)' }
     ],
     correctAnswer: ['D'],
     tolerance: 0,
@@ -440,20 +264,66 @@ export const sampleQuestions = [
     marked: []
   },
   {
-    testId: 'conic-sections-practice-01',
-    number: 17, // Book Q164 (Passage-2)
+    testId: 'conic-section-practice-02',
+    number: 10, // Paper 1 - Q51 (Converted from numerical to Single Correct)
     type: 'mcq',
     allowMultiple: false,
     prompt:
-      '**Passage-2:** Tangents are drawn from the point $P(3, 4)$ to the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ touching the ellipse at points $A$ and $B$.\n\nThe orthocenter of the triangle $PAB$ is',
+      'Let $H : x^2 - y^2 = 1$ and $A$ be its pair of asymptotes. Let $P$ be a parabola having the same vertex as $H$ and having $A$ as tangents. The area bounded by the latus rectum of $P$ with $A$ equals (in sq. units)',
     imageUrl: '',
     images: [],
     imageAlt: '',
     options: [
-      { key: 'A', text: '$\\left(5, \\frac{8}{7}\\right)$' },
-      { key: 'B', text: '$\\left(\\frac{7}{5}, \\frac{25}{8}\\right)$' },
-      { key: 'C', text: '$\\left(\\frac{11}{5}, \\frac{8}{5}\\right)$' },
-      { key: 'D', text: '$\\left(\\frac{8}{25}, \\frac{7}{5}\\right)$' }
+      { key: 'A', text: '$2$' },
+      { key: 'B', text: '$4$' },
+      { key: 'C', text: '$6$' },
+      { key: 'D', text: '$8$' }
+    ],
+    correctAnswer: ['B'],
+    tolerance: 0,
+    visited: false,
+    answered: false,
+    solution: [],
+    marked: []
+  },
+  {
+    testId: 'conic-section-practice-02',
+    number: 11, // Paper 2 - Q35
+    type: 'mcq',
+    allowMultiple: false,
+    prompt:
+      'A tangent is drawn at any point $P$ on the parabola $y^2 = 32x$. Now two mutually perpendicular tangents are drawn to the circle $x^2 + y^2 = 32$ from any point on this tangent. If the chord of contact of the circle and tangent at $P$ always meet in a fixed point, then possible coordinates of $P$ is/are',
+    imageUrl: '',
+    images: [],
+    imageAlt: '',
+    options: [
+      { key: 'A', text: '$(8, 16),\\ (8, -16)$' },
+      { key: 'B', text: '$(2, 8),\\ (2, -8)$' },
+      { key: 'C', text: '$\\left(\\frac{1}{2}, 4\\right),\\ \\left(\\frac{1}{2}, -4\\right)$' },
+      { key: 'D', text: '$\\left(\\frac{1}{8}, 2\\right),\\ \\left(\\frac{1}{8}, -2\\right)$' }
+    ],
+    correctAnswer: ['A'],
+    tolerance: 0,
+    visited: false,
+    answered: false,
+    solution: [],
+    marked: []
+  },
+  {
+    testId: 'conic-section-practice-02',
+    number: 12, // Paper 2 - Q37
+    type: 'mcq',
+    allowMultiple: false,
+    prompt:
+      'Consider an ellipse $E : \\frac{x^2}{25} + \\frac{y^2}{80} = 1$ and a chord $L$ of the ellipse $E$ which is bisected at point $P\\left(\\frac{5}{2}, \\alpha\\right)$; $\\alpha \\in \\mathbb{I}$. If the chord has integral slope and $P_1$ and $P_2$ be the positions of $P$ for which $|\\alpha|$ is maximum, then',
+    imageUrl: '',
+    images: [],
+    imageAlt: '',
+    options: [
+      { key: 'A', text: 'number of possible values of $\\alpha$ is/are $7$' },
+      { key: 'B', text: 'number of possible values of $\\alpha$ is/are $8$' },
+      { key: 'C', text: 'equation of parabola having latus rectum $P_1P_2$ is $y^2 = -8\\left(x - \\frac{9}{2}\\right)$' },
+      { key: 'D', text: 'the chord passing through the points $P_1$ and $P_2$ intersect at $\\left(\\frac{11}{2}, 0\\right)$' }
     ],
     correctAnswer: ['C'],
     tolerance: 0,
@@ -462,24 +332,93 @@ export const sampleQuestions = [
     solution: [],
     marked: []
   },
+
+  // ==================== SECTION 3: NUMERICAL VALUE (+4, 0) (Q13 - Q17) ====================
   {
-    testId: 'conic-sections-practice-01',
-    number: 18, // Book Q165 (Passage-2)
-    type: 'mcq',
+    testId: 'conic-section-practice-02',
+    number: 13, // Paper 2 - Q42
+    type: 'numerical',
     allowMultiple: false,
     prompt:
-      '**Passage-2:** Tangents are drawn from the point $P(3, 4)$ to the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ touching the ellipse at points $A$ and $B$.\n\nThe equation of the locus of the point whose distances from the point $P$ and the line $AB$ are equal, is',
+      'Consider a parabola $y^2 = 4x$ and an ellipse $\\frac{x^2}{50} + \\frac{y^2}{4} = 1$. The number of points $P(h, k)$; $h, k \\in \\mathbb{I}$ inside the ellipse from which exactly one normal can be drawn to the parabola is/are',
     imageUrl: '',
     images: [],
     imageAlt: '',
-    options: [
-      { key: 'A', text: '$9x^2 + y^2 - 6xy - 54x - 62y + 241 = 0$' },
-      { key: 'B', text: '$x^2 + 9y^2 + 6xy - 54x + 62y - 241 = 0$' },
-      { key: 'C', text: '$9x^2 + 9y^2 - 6xy - 54x - 62y - 241 = 0$' },
-      { key: 'D', text: '$x^2 + y^2 - 2xy + 27x + 31y - 120 = 0$' }
-    ],
-    correctAnswer: ['A'],
+    options: [],
+    correctAnswer: [2],
     tolerance: 0,
+    visited: false,
+    answered: false,
+    solution: [],
+    marked: []
+  },
+  {
+    testId: 'conic-section-practice-02',
+    number: 14, // Paper 2 - Q45
+    type: 'numerical',
+    allowMultiple: false,
+    prompt:
+      'Let a point $P$ lie on $5x - 12y - 17 = 0$, point $Q$ lie on $12x + 5y - 7 = 0$, and point $R$ be $(-4, 11)$. If $PQRS$ is a rhombus having side length $13$ units, then the locus of $S$ is a conic whose latus rectum is $k$ units. Then the value of $k^2$ is',
+    imageUrl: '',
+    images: [],
+    imageAlt: '',
+    options: [],
+    correctAnswer: [676],
+    tolerance: 0,
+    visited: false,
+    answered: false,
+    solution: [],
+    marked: []
+  },
+  {
+    testId: 'conic-section-practice-02',
+    number: 15, // Paper 2 - Q47
+    type: 'numerical',
+    allowMultiple: false,
+    prompt:
+      'Consider a circle $S = 0$ which touches the line $3x + 4y - 5 = 0$ at $P(-5, 5)$ and intercepts a chord of length $2\\sqrt{161}$ on the line $4x - 3y - 5 = 0$. Also $(-1, -1)$ lies inside the circle. Let the point on the circle $S = 0$ at a distance of $\\sqrt{90}$ units from the point $P(-5, 5)$ be $(\\alpha, \\beta)$; $\\alpha > 0$. Then the value of $(\\alpha - 2\\beta)$ is',
+    imageUrl: '',
+    images: [],
+    imageAlt: '',
+    options: [],
+    correctAnswer: [6],
+    tolerance: 0,
+    visited: false,
+    answered: false,
+    solution: [],
+    marked: []
+  },
+  {
+    testId: 'conic-section-practice-02',
+    number: 16, // Paper 2 - Q48 (Paragraph)
+    type: 'numerical',
+    allowMultiple: false,
+    prompt:
+      '**Paragraph:** A circle having centre $C$ lying on the curve $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$ intersects the rectangular hyperbola $xy = 72$ in four points $(x_i, y_i)$; $i = 1, 2, 3, 4$ represented by $P, Q, R, S$.\n\nIf $C$ is fixed, then the locus of the centroid of triangle $PQR$ is a conic whose latus rectum is of length',
+    imageUrl: '',
+    images: [],
+    imageAlt: '',
+    options: [],
+    correctAnswer: [8],
+    tolerance: 0.01,
+    visited: false,
+    answered: false,
+    solution: [],
+    marked: []
+  },
+  {
+    testId: 'conic-section-practice-02',
+    number: 17, // Paper 2 - Q49 (Paragraph)
+    type: 'numerical',
+    allowMultiple: false,
+    prompt:
+      '**Paragraph:** A circle having centre $C$ lying on the curve $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$ intersects the rectangular hyperbola $xy = 72$ in four points $(x_i, y_i)$; $i = 1, 2, 3, 4$ represented by $P, Q, R, S$.\n\nIf $C$ is variable, then the locus of the focus of the locus of the centroid of $\\triangle PQR$ is a conic having eccentricity $e$, where $18e^2$ is',
+    imageUrl: '',
+    images: [],
+    imageAlt: '',
+    options: [],
+    correctAnswer: [26],
+    tolerance: 0.01,
     visited: false,
     answered: false,
     solution: [],
@@ -489,7 +428,7 @@ export const sampleQuestions = [
 await mongoose.connect(process.env.MONGO_URI);
 
 await TestConfig.insertOne(testConfig);
-// await Problem.deleteMany({testId:"conic-sections-practice-01"});
+// await Problem.deleteMany({testId:"conic-section-practice-02"});
 await Problem.insertMany(sampleQuestions);
 
 console.log(
